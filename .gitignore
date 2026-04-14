@@ -1,0 +1,19 @@
+# Python caches
+__pycache__/
+*.pyc
+
+# Archives
+*.zip
+
+# Course-level material
+CSE-572_Spring-B-2023_MCS-Syllabus.pdf
+
+# Separate repo handled later
+Project 2/
+
+# Course template material
+Project 1/Template_Requirements.docx
+
+# OS files
+.DS_Store
+Thumbs.db

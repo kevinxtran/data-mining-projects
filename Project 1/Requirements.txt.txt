@@ -1,0 +1,7 @@
+README
+
+Steps to Execute Code:
+1.	Make sure to have pandas and numpy installed
+2.	Run main.py
+3.	Check the Result.csv for result
+
